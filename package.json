@@ -1,0 +1,6 @@
+{
+  "name": "godot-mcp",
+  "private": true,
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4" }
+}
